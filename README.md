@@ -1,7 +1,7 @@
-# BCS504L Part B - Internship Diary Manager (Jeevan U S)
+# BCS504L Part B - Internship Diary Manager (Dhanalakshmi m)
 
-- **Student Name:** Jeevan U S
-- **USN:** 4PM24CS059
+- **Student Name:** Dhanalakshmi m
+- **USN:** 4PM24CS038
 - **Semester & Section:** 5th Semester, Section A, CSE
 - **Institution:** PES Institute of Technology and Management (PESITM), Shivamogga
 - **University Scheme:** VTU 2022 Scheme
